@@ -1,0 +1,6 @@
+{
+  "name": "Taekwondo Huỳnh Lâm",
+  "description": "Câu lạc bộ Taekwondo Huỳnh Lâm - Đào tạo võ thuật chuyên nghiệp tại TP.HCM",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
